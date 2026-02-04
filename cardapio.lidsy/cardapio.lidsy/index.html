@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Menu Restaurante</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="menu-container">
+
+<h1>MENU <span>restaurante</span></h1>
+
+<div class="products">
+
+<div class="item">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6x41zK3XQ1L5tNtNGpNYxYM9-dvPc4hk7Zg&s">
+<div class="price">$10</div>
+<p>Carne Alho Óleo</p>
+
+<div class="controls">
+<button onclick="removeItem(10,'q1')">-</button>
+<span id="q1">0</span>
+<button onclick="addItem(10,'q1')">+</button>
+</div>
+</div>
+
+<div class="item">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVhXxQrlJuSt-KebtxbFz0jbUsL2e_q_y8Aw&s">
+<div class="price">$10</div>
+<p>Carne Tradicional</p>
+
+<div class="controls">
+<button onclick="removeItem(10,'q2')">-</button>
+<span id="q2">0</span>
+<button onclick="addItem(10,'q2')">+</button>
+</div>
+</div>
+
+<div class="item">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlnejyYCXSYYiusR9U8nNdttumBrLCR4T9Ow&s">
+<div class="price">$10</div>
+<p>Frango com Alho</p>
+
+<div class="controls">
+<button onclick="removeItem(10,'q3')">-</button>
+<span id="q3">0</span>
+<button onclick="addItem(10,'q3')">+</button>
+</div>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e">
+<div class="price">$10</div>
+<p>Pizza Frango</p>
+
+<div class="controls">
+<button onclick="removeItem(10,'q4')">-</button>
+<span id="q4">0</span>
+<button onclick="addItem(10,'q4')">+</button>
+</div>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1">
+<div class="price">$10</div>
+<p>Carne Picante</p>
+
+<div class="controls">
+<button onclick="removeItem(10,'q5')">-</button>
+<span id="q5">0</span>
+<button onclick="addItem(10,'q5')">+</button>
+</div>
+</div>
+
+</div>
+
+<p class="pedido-text">SEU PEDIDO</p>
+
+<div class="pedido-box">
+<p>Itens: <span id="itens">0</span></p>
+<p>Total: R$ <span id="total">0</span></p>
+<div id="valor"></div>
+</div>
+
+<div class="info-box">
+<p>Forma de pagamento</p>
+
+<select id="pagamento">
+<option value="">Selecione</option>
+<option value="Cartão">Cartão</option>
+<option value="Pix">Pix</option>
+<option value="Dinheiro">Dinheiro em espécie</option>
+</select>
+</div>
+
+<div class="info-box">
+<p>Localização / Endereço</p>
+<input type="text" id="localizacao" placeholder="Digite seu endereço...">
+</div>
+
+<div class="buttons">
+<button class="finalizar" onclick="finalizar()">Finalizar</button>
+<button class="cancelar" onclick="cancelar()">Cancelar</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
